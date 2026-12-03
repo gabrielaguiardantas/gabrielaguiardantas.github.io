@@ -19,7 +19,7 @@ Este documento orienta a modernização do portfólio e registra o andamento. A 
 
 ## Estado atual e próximo passo
 
-_Atualizado em 2026-11-19._
+_Atualizado em 2026-12-03._
 
 - **Onde paramos:**
   - A [Fase 1](#fase-1-fundação-de-versões) está concluída. O site abre na v2, o card v1.0 leva a 2023 num iframe, o botão "Voltar para 2026" e o "Voltar" do navegador ([D10](#registro-de-decisões)) trazem de volta, e tudo isso está coberto pelo E2E.
@@ -358,3 +358,4 @@ Revisão de dependências na volta da pausa, em 2026-11-17:
 | 2026-11-19 | 7 | A miniatura da foto da família fica dentro do painel da seção no computador (em inglês, ela saía cortada pela esquerda). 240 execuções E2E sem falha, em duas rodadas | `2812a08` |
 | 2026-11-19 | 7 | Currículo em PDF (PT e EN, 1 página, gerado por `npm run resume`) e o botão dele na coluna de identidade, com o ícone de PDF escolhido entre dez opções. O site abre no idioma do navegador (D19). 130 testes E2E | `9125b28`, `83e34c9` |
 | 2026-11-19 | 7 | **v2.1.0 lançada.** `package.json` em 2.1.0 e os rótulos do site em "v2.1" (footer, seção Versões e o aviso do leitor de tela), com o card da v1 intacto (D17) | tag `v2.1.0` |
+| 2026-12-03 | — | Currículo: o bullet do Claude diz "Nos 4 meses finais" (EN: "…in my final 4 months."), alinhado ao README do perfil, porque "últimos" passou a soar como o presente depois da saída da Fitinsur. PDFs regenerados, com 1 página cada | `abc9aca` |
