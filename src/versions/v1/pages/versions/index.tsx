@@ -31,7 +31,7 @@ function Versions() {
               <h2>{version}</h2>
               <span>{isPortuguese ? year.ptBr : year.eng}</span>
               <p>{isPortuguese ? description.ptBr : description.eng}</p>
-              {/* exceção ao congelamento da v1 (D4): o card v2.0 leva de volta a 2026 */}
+              {/* exceção ao congelamento da v1 (D4): o card v2.1 leva de volta a 2026 */}
               <button disabled={current} onClick={backTo2026}>
                 {current
                   ? isPortuguese ? "Atual" : "Current"

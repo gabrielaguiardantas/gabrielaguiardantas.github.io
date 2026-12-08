@@ -9,11 +9,11 @@ export const versionsArray = [
       current: true,
     },
     {
-      version: "v2.0",
-      year: { ptBr: "Em breve", eng: "Soon" },
+      version: "v2.1",
+      year: { ptBr: "2026", eng: "2026" },
       description: {
-        ptBr: "Nova estrutura (em construção)",
-        eng: "New structure (under construction)",
+        ptBr: "Versão atual — novo design e conteúdo revisado",
+        eng: "Current version — new design and revised content",
       },
       current: false,
     },
