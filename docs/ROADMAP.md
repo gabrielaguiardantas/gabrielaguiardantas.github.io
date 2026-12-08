@@ -19,7 +19,7 @@ Este documento orienta a modernização do portfólio e registra o andamento. A 
 
 ## Estado atual e próximo passo
 
-_Atualizado em 2026-12-03._
+_Atualizado em 2026-12-08._
 
 - **Onde paramos:**
   - A [Fase 1](#fase-1-fundação-de-versões) está concluída. O site abre na v2, o card v1.0 leva a 2023 num iframe, o botão "Voltar para 2026" e o "Voltar" do navegador ([D10](#registro-de-decisões)) trazem de volta, e tudo isso está coberto pelo E2E.
@@ -63,6 +63,7 @@ _Atualizado em 2026-12-03._
 | D17 | 2026-11-18 | **Conteúdo da v2**, alinhado ao LinkedIn e ao GitHub. **Sobre:** a abertura e as conquistas do Sobre do LinkedIn, a formação, um parágrafo sobre a prática na Fitinsur, a trajetória com links e, no fim, como tudo começou, com a foto da família (miniatura ao passar o mouse, ampliada ao clicar). **Stacks:** os grupos das Hard skills do LinkedIn, mais o que os projetos mostram, com o Claude num grupo próprio e todos os chips iguais. **Projetos:** os 6 fixados no GitHub, com os textos do README, uma observação sobre o código privado da Fitinsur e a seleção, e um link para todos os repositórios. **Mantidos:** a tagline em português, o "Vamos conversar?" do Contato e o card "Em breve" da v2.0 dentro da v1. | Os três canais contam a mesma história. Um chip destacado parecia um item selecionado. Um link "no ar" para o próprio site não leva a lugar nenhum. A v1 é a cápsula do tempo de 2023 ([D1](#registro-de-decisões)), quando a v2 era mesmo "em breve". |
 | D18 | 2026-11-18 | **Efeito da volta no tempo:** o **contador** com o `<GAD />`, escolhido num protótipo entre quatro efeitos (terminal, contador, filme antigo e rebobinar) e cinco formas de contador. A página escurece, `<GAD year={2026} />` aparece grande e o último dígito rola 6 → 5 → 4 → 3, com `// voltando no tempo` embaixo; depois a v1 aparece. Na volta, o mesmo efeito rola de 2023 a 2026, com `// de volta ao presente`. O efeito roda em toda troca de versão (card, botão "Voltar para 2026" e "Voltar"/"Avançar" do navegador), dura cerca de 1,7 s e, na primeira visita, espera a v1 carregar, parado em 2023 com `// carregando 2023…`. Com "menos movimento", vira uma troca suave de 0,3 s. | O `<GAD />` é o centro da navegação da v2, então vê-lo "mudar de ano" liga o efeito à identidade do site. A forma é curta o bastante para ficar grande na tela e ser lida em menos de 2 segundos. O efeito cobre o carregamento do iframe, que antes aparecia de repente. |
 | D19 | 2026-11-19 | **Idioma inicial:** a v2 abre no **idioma preferido do navegador**: português (pt-BR, pt-PT…) em PT e qualquer outro em inglês. A bandeira troca o idioma só durante a visita, **sem guardar a escolha** (nada de `localStorage`). O currículo em PDF segue o idioma ativo. | A primeira visita é a que mais importa, e um recrutador de fora já chega em inglês, o que guardar a escolha não resolveria. Fica no espírito da [D3](#registro-de-decisões): nada guardado entre visitas. Efeitos aceitos: um navegador brasileiro configurado em inglês abre em inglês, e o robô do Google indexa o texto das seções em inglês (o título e a descrição continuam fixos em PT no HTML). |
+| D20 | 2026-12-08 | **O card da v2 dentro da v1 deixa de ser "Em breve"** e revê a parte da [D17](#registro-de-decisões) que o mantinha. Agora mostra **v2.1 · 2026 · "Versão atual — novo design e conteúdo revisado"** ("Current version — new design and revised content" em inglês). O card da v1.0 continua igual. | Com a v2 pronta e no ar, "Nova estrutura (em construção)" passava uma informação errada a quem volta a 2023. O card já era uma exceção ao congelamento ([D4](#registro-de-decisões)), e agora segue o card da própria v2 e o footer. |
 
 ## Fase 0: Pré-desenvolvimento
 
@@ -215,7 +216,7 @@ Revisão de dependências na volta da pausa, em 2026-11-17:
 ### Versões e Contato
 
 - [x] Dados da v2: **v1.0** com "2023 · Versão original", que abre a v1, e **v2.0** com "2026 · Versão atual".
-- [x] O card "Em breve" da v2.0, dentro da v1, fica como está ([D17](#registro-de-decisões)).
+- [x] O card "Em breve" da v2.0, dentro da v1, fica como está ([D17](#registro-de-decisões)). Revisto em 2026-12-08: o card passou a mostrar a v2.1 como versão atual ([D20](#registro-de-decisões)).
 - [x] O Contato mantém "Vamos conversar?" ("Shall we talk?" em inglês), e o LinkedIn passa a usar o mesmo final.
 
 ### Guia e inglês
@@ -359,3 +360,4 @@ Revisão de dependências na volta da pausa, em 2026-11-17:
 | 2026-11-19 | 7 | Currículo em PDF (PT e EN, 1 página, gerado por `npm run resume`) e o botão dele na coluna de identidade, com o ícone de PDF escolhido entre dez opções. O site abre no idioma do navegador (D19). 130 testes E2E | `9125b28`, `83e34c9` |
 | 2026-11-19 | 7 | **v2.1.0 lançada.** `package.json` em 2.1.0 e os rótulos do site em "v2.1" (footer, seção Versões e o aviso do leitor de tela), com o card da v1 intacto (D17) | tag `v2.1.0` |
 | 2026-12-03 | — | Currículo: o bullet do Claude diz "Nos 4 meses finais" (EN: "…in my final 4 months."), alinhado ao README do perfil, porque "últimos" passou a soar como o presente depois da saída da Fitinsur. PDFs regenerados, com 1 página cada | `abc9aca` |
+| 2026-12-08 | — | O card da v2 dentro da v1 troca "Em breve" e "Nova estrutura (em construção)" por v2.1 · 2026 · "Versão atual — novo design e conteúdo revisado" (D20). 130 testes E2E | `ddd1329` |
